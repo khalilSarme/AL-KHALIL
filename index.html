@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="%BASE_URL%images/brand/al-khalil-logo.jpg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%images/brand/al-khalil-logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AL KHALIL — UI/UX design and web & app development: accessible, pixel-perfect digital products."
+    />
+    <meta name="theme-color" content="#0b1029" />
+    <meta property="og:title" content="AL KHALIL — UI/UX · Web & App Development" />
+    <meta
+      property="og:description"
+      content="We design interfaces people love to use — and build them to pixel-perfect, accessible code."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('forma-theme')
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {}
+    </script>
+    <title>AL KHALIL — UI/UX · Web & App Development Portfolio</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

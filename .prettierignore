@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+coverage
+pnpm-lock.yaml
+# Machine-written by the local dashboard on every save — formatting it
+# here would just be overwritten (and break format:check) on the next save.
+src/data/content.json
+.dashboard-backups
+dashboard/dist

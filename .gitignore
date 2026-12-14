@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+# Local dashboard backups (created on every dashboard save)
+.dashboard-backups/
+
+# Local content dashboard — NEVER published to git. It runs only on this
+# machine (pnpm dashboard) and edits committed files (src/data/content.json,
+# public/images/) which are then pushed to deploy. See DASHBOARD.md.
+dashboard/
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntls
+*.ntsl
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example

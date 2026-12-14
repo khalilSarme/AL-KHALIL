@@ -1,0 +1,85 @@
+# Deploy the BUILT portfolio (dist/) to GitHub Pages.
+#
+# How it works:
+#   • You push SOURCE code to this repo (your content.json edits from the
+#     local dashboard included). GitHub Pages never serves the source —
+#     it serves only the `dist/` artifact built by this workflow.
+#   • The local dashboard is never part of the build or the deployment.
+#
+# One-time setup in GitHub:
+#   Repo → Settings → Pages → Build and deployment → Source: "GitHub Actions"
+#
+# Base path: project sites (https://<user>.github.io/<repo>/) are built
+# with VITE_BASE=/<repo>/ automatically; a user site repo
+# (<user>.github.io) is built at "/". A custom domain also uses "/"
+# (set the domain in Settings → Pages, then remove any VITE_BASE need).
+name: Deploy portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Compute base path (project site vs user site)
+        id: base
+        run: |
+          REPO_NAME="${{ github.event.repository.name }}"
+          if [[ "$REPO_NAME" == *.github.io ]]; then
+            echo "value=/" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=/${REPO_NAME}/" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies (portfolio only — dashboard is local-only, never published)
+        run: pnpm install --frozen-lockfile
+
+      - name: Build portfolio (dist/ + SPA 404 fallback)
+        run: pnpm build
+        env:
+          VITE_BASE: ${{ steps.base.outputs.value }}
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload built site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,6 @@
+# The published portfolio workspace contains ONLY the root site.
+# The local dashboard (dashboard/) is deliberately NOT a workspace
+# member: it is git-ignored, never published, and has its own
+# standalone workspace/lockfile (dashboard/pnpm-workspace.yaml).
+packages:
+  - '.'
