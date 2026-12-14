@@ -78,6 +78,10 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # Create/enable the Pages site (GitHub Actions source) if needed,
+          # so no manual Settings → Pages step is required.
+          enablement: true
 
       - name: Upload built site artifact
         uses: actions/upload-pages-artifact@v3
