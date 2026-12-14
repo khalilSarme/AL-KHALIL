@@ -33,8 +33,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout source
-        uses: actions/checkout@v4
+      # NOTE: this repository uses Git's SHA-256 object format, and
+      # actions/checkout's git fetch fails on it ("couldn't find remote
+      # ref <sha>"). Downloading the source tarball for the exact commit
+      # sidesteps git entirely — the repo is public, so no auth is needed.
+      - name: Download source archive
+        run: |
+          mkdir -p source
+          curl -fsSL "https://codeload.github.com/${{ github.repository }}/tar.gz/${{ github.sha }}" \
+            | tar -xz --strip-components=1 -C source
+          ls source
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -46,6 +54,7 @@ jobs:
         with:
           node-version: 22
           cache: pnpm
+          cache-dependency-path: source/pnpm-lock.yaml
 
       - name: Compute base path (project site vs user site)
         id: base
@@ -58,9 +67,11 @@ jobs:
           fi
 
       - name: Install dependencies (portfolio only — dashboard is local-only, never published)
+        working-directory: source
         run: pnpm install --frozen-lockfile
 
       - name: Build portfolio (dist/ + SPA 404 fallback)
+        working-directory: source
         run: pnpm build
         env:
           VITE_BASE: ${{ steps.base.outputs.value }}
@@ -71,7 +82,7 @@ jobs:
       - name: Upload built site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: source/dist
 
   deploy:
     needs: build
