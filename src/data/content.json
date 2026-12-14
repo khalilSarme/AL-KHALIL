@@ -486,28 +486,6 @@
           "label": "Enterprise deals won"
         }
       ]
-    },
-    {
-      "slug": "khalilapp",
-      "title": "KhalilApp",
-      "client": "SyrianTech",
-      "year": "2026",
-      "category": "product",
-      "platform": "vue",
-      "summary": "Test",
-      "cover": "/images/projects/al-khalil-logo.jpg",
-      "coverAlt": "Test Leader",
-      "tags": [
-        "Vue"
-      ],
-      "services": [],
-      "stack": [],
-      "deliverables": [],
-      "challenge": "",
-      "approach": "",
-      "outcome": "",
-      "metrics": [],
-      "featured": true
     }
   ],
   "testimonials": [
