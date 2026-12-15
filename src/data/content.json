@@ -8,27 +8,10 @@
     "heroTitleBottom": "to use.",
     "heroLead": "A compact team of product designers and front-end engineers. We research, design and ship accessible, pixel-perfect interfaces — from first sketch to production Vue code.",
     "email": "hello@forma.studio",
-    "phone": "+49 30 555 0142",
-    "location": "Berlin · Remote-first, worldwide",
+    "phone": "+963 992 825 109",
+    "location": "Syria, Hama",
     "availability": "Booking new projects for Q3 2026",
-    "stats": [
-      {
-        "value": "48+",
-        "label": "Projects shipped"
-      },
-      {
-        "value": "12",
-        "label": "Design awards"
-      },
-      {
-        "value": "9 yrs",
-        "label": "Working together"
-      },
-      {
-        "value": "98%",
-        "label": "Client retention"
-      }
-    ],
+    "stats": [],
     "clients": [
       "Lumen Bank",
       "Northwind",
@@ -52,132 +35,15 @@
       "Web Apps"
     ],
     "socials": {
-      "linkedin": "https://linkedin.com/company/forma-studio",
-      "github": "https://github.com/forma-studio",
-      "dribbble": "https://dribbble.com/forma-studio",
-      "x": "https://x.com/formastudio"
+      "linkedin": "",
+      "github": "",
+      "dribbble": "",
+      "x": ""
     }
   },
-  "services": [
-    {
-      "icon": "search",
-      "track": "design",
-      "title": "UX Research & Strategy",
-      "description": "Interviews, usability tests and journey mapping that turn assumptions into evidence — before a single pixel is drawn.",
-      "points": [
-        "User interviews & testing",
-        "Journey & service mapping",
-        "Heuristic audits"
-      ]
-    },
-    {
-      "icon": "pen-tool",
-      "track": "design",
-      "title": "UI & Product Design",
-      "description": "Interfaces that feel inevitable: clear hierarchy, honest states and brand personality, delivered as developer-ready Figma files.",
-      "points": [
-        "Web & mobile apps",
-        "Design systems",
-        "Interactive prototypes"
-      ]
-    },
-    {
-      "icon": "sparkles",
-      "track": "both",
-      "title": "Motion & Interaction",
-      "description": "Purposeful micro-interactions and motion language that guide attention and make products feel alive — never noisy.",
-      "points": [
-        "Motion specifications",
-        "Vue transitions",
-        "Lottie & micro-copy"
-      ]
-    },
-    {
-      "icon": "code",
-      "track": "frontend",
-      "title": "Front-End Engineering",
-      "description": "Production Vue 3 + TypeScript codebases: component libraries, state management and tooling your team can actually maintain.",
-      "points": [
-        "Vue 3 / Nuxt / Vite",
-        "Type-safe components",
-        "Storybook & testing"
-      ]
-    },
-    {
-      "icon": "accessibility",
-      "track": "frontend",
-      "title": "Accessibility & Performance",
-      "description": "WCAG 2.2 AA, Core Web Vitals and resilient responsive layouts baked in from day one — not bolted on at the end.",
-      "points": [
-        "WCAG 2.2 AA audits",
-        "Lighthouse ≥ 95",
-        "Semantic, keyboard-first"
-      ]
-    },
-    {
-      "icon": "rocket",
-      "track": "frontend",
-      "title": "Launch & Handover",
-      "description": "We ship with you: CI pipelines, documentation and pair-programming sessions so your team owns the product confidently.",
-      "points": [
-        "CI/CD & releases",
-        "Docs & workshops",
-        "Ongoing support"
-      ]
-    }
-  ],
-  "processSteps": [
-    {
-      "number": "01",
-      "title": "Discover",
-      "description": "Stakeholder interviews, research and analytics review. We frame the real problem and define success metrics together.",
-      "duration": "Week 1–2"
-    },
-    {
-      "number": "02",
-      "title": "Define",
-      "description": "Personas, journeys and information architecture. Wireframes validate structure before visual design begins.",
-      "duration": "Week 2–3"
-    },
-    {
-      "number": "03",
-      "title": "Design",
-      "description": "High-fidelity UI in Figma, interactive prototypes and usability testing with real users — iterated until it clicks.",
-      "duration": "Week 3–6"
-    },
-    {
-      "number": "04",
-      "title": "Develop",
-      "description": "Pixel-perfect Vue implementation with accessibility and performance budgets, reviewed against the design daily.",
-      "duration": "Week 5–9"
-    },
-    {
-      "number": "05",
-      "title": "Deliver",
-      "description": "Launch, measure, learn. We hand over clean code, documentation and a roadmap for the next iteration.",
-      "duration": "Week 9+"
-    }
-  ],
+  "services": [],
+  "processSteps": [],
   "teamMembers": [],
   "projects": [],
-  "testimonials": [
-    {
-      "quote": "AL KHALIL didn’t just redesign our app — they taught our whole team how to think about it. The design system they left behind still powers every release we ship.",
-      "name": "Elena Rossi",
-      "role": "VP Product",
-      "company": "Lumen Financial Group"
-    },
-    {
-      "quote": "The rare team where the designer sits in the code review and the engineer sits in the user test. Nothing gets lost between Figma and production.",
-      "name": "Marcus Hale",
-      "role": "CTO",
-      "company": "Northwind Outfitters"
-    },
-    {
-      "quote": "Our accessibility audit went from failing 31 checks to full WCAG 2.2 AA — and patients genuinely thank us for the portal now.",
-      "name": "Dr. Amara Osei",
-      "role": "Director of Digital Health",
-      "company": "Atlas Clinics Network"
-    }
-  ]
+  "testimonials": []
 }
