@@ -37,3 +37,9 @@ dashboard/
 .env
 .env.*
 !.env.example
+
+# Local one-click publisher — NEVER published to git. Double-click
+# "Publish Portfolio" in this folder (or run ./publish.sh) to add
+# src/data/content.json + public/images, commit, and push. See publish.sh.
+/publish.sh
+/Publish Portfolio.desktop
