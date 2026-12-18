@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AL KHALIL Manager</title>
+    <meta
+      name="description"
+      content="Rust PWA to manage the AL KHALIL portfolio content with GitHub sync and offline drafts."
+    />
+    <meta name="theme-color" content="#101736" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AK Manager" />
+
+    <!-- wasm-opt disabled: avoids a large binaryen download; rustc opt-level="s" + LTO already size-optimises -->
+    <link data-trunk rel="rust" data-wasm-opt="0" />
+    <link data-trunk rel="css" href="styles.css" />
+    <link data-trunk rel="copy-file" href="manifest.webmanifest" />
+    <link data-trunk rel="copy-file" href="sw.js" />
+    <link data-trunk rel="copy-file" href="icon.svg" />
+    <link data-trunk rel="copy-dir" href="icons" />
+
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot">
+        <div class="boot-mark">AK</div>
+        <p>Loading AL KHALIL Manager…</p>
+      </div>
+    </div>
+    <noscript>AL KHALIL Manager needs JavaScript + WebAssembly enabled.</noscript>
+    <script>
+      // Minimal JS glue only: service-worker registration + install prompt.
+      // All application logic is Rust/WASM.
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function (err) {
+            console.warn("Service worker registration failed:", err);
+          });
+        });
+      }
+      var deferredInstallPrompt = null;
+      window.addEventListener("beforeinstallprompt", function (event) {
+        event.preventDefault();
+        deferredInstallPrompt = event;
+      });
+      window.__alkPromptInstall = function () {
+        if (!deferredInstallPrompt) return false;
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.finally(function () {
+          deferredInstallPrompt = null;
+        });
+        return true;
+      };
+      window.__alkCanInstall = function () {
+        return !!deferredInstallPrompt;
+      };
+    </script>
+  </body>
+</html>

@@ -22,6 +22,8 @@ and Tailwind CSS v4**, using **pnpm** as the package manager.
 - **Type-safe content** — all portfolio data is typed (`TeamMember`, `Project`, `Service`…) in `shared/content-types.ts`, so the site and dashboard can never drift.
 - **Local content dashboard** — a never-deployed, localhost-only Vue app (`pnpm dashboard`) for editing projects/team/services/testimonials/process/site settings and uploading images, with validation, automatic backups and Export/Import. See [DASHBOARD.md](DASHBOARD.md).
 
+- **Manager PWA** — an installable Rust (Yew → WebAssembly) app in [`manager/`](manager/), deployed with the site at `/manager/`, for editing the same `content.json` from phone or desktop with offline drafts and GitHub sync (publishing commits `content.json`, which redeploys the site). See [manager/README.md](manager/README.md).
+
 ## 🛠 Tech stack
 
 | Layer         | Choice                                               |

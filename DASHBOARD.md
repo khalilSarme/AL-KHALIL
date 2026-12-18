@@ -4,6 +4,12 @@ A small, **local-only** admin UI for editing everything on the portfolio site �
 projects, team, services, testimonials, process steps and site settings —
 without touching code. It replaces hand-editing the old `portfolio.ts` file.
 
+> 📱 **Prefer editing from your phone?** The Rust manager PWA in
+> [`manager/`](manager/README.md) edits the same `content.json` with
+> offline drafts and publishes by committing to GitHub. It is deployed
+> with the site at `/manager/`. This local dashboard remains available
+> for offline, no-token editing on your own machine.
+>
 > ⚠️ The dashboard is a development tool that runs on your own machine at
 > `127.0.0.1:5174` with **no authentication**. Never deploy it, never expose
 > its port, and never point it at a public host. Only the portfolio site

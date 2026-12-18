@@ -1,0 +1,42 @@
+[package]
+name = "al-khalil-manager"
+version = "1.0.0"
+edition = "2021"
+description = "Rust/WASM PWA to manage the AL KHALIL portfolio content.json with GitHub sync and offline drafts"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+yew = { version = "0.21", features = ["csr"] }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+gloo-net = "0.6"
+gloo-file = { version = "0.3", features = ["futures"] }
+web-sys = { version = "0.3", features = [
+    "Window",
+    "Document",
+    "Element",
+    "HtmlElement",
+    "HtmlAnchorElement",
+    "HtmlInputElement",
+    "HtmlSelectElement",
+    "HtmlTextAreaElement",
+    "File",
+    "FileList",
+    "Blob",
+    "BlobPropertyBag",
+    "Url",
+    "Storage",
+    "Event",
+    "InputEvent",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

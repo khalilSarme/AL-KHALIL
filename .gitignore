@@ -43,3 +43,8 @@ dashboard/
 # src/data/content.json + public/images, commit, and push. See publish.sh.
 /publish.sh
 /Publish Portfolio.desktop
+
+# Rust manager PWA (manager/) — build outputs; source is committed and
+# built by the Pages workflow into dist/manager/ (see manager/README.md).
+/manager/target/
+/manager/dist/

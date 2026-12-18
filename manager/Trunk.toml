@@ -1,0 +1,11 @@
+[build]
+target = "index.html"
+dist = "dist"
+# Relative public URL: the built PWA works from a domain root AND from a
+# sub-path such as /manager/ without rebuilding.
+public_url = "./"
+
+[serve]
+addresses = ["127.0.0.1"]
+port = 8080
+open = false

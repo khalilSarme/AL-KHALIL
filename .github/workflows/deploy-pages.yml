@@ -5,6 +5,10 @@
 #     local dashboard included). GitHub Pages never serves the source —
 #     it serves only the `dist/` artifact built by this workflow.
 #   • The local dashboard is never part of the build or the deployment.
+#   • The Rust manager PWA (manager/) IS built and deployed alongside the
+#     portfolio, served at /manager/. It contains no secrets — publishing
+#     from it requires the owner's personal GitHub token, entered in their
+#     own browser (see manager/README.md).
 #
 # One-time setup in GitHub:
 #   Repo → Settings → Pages → Build and deployment → Source: "GitHub Actions"
@@ -75,6 +79,42 @@ jobs:
         run: pnpm build
         env:
           VITE_BASE: ${{ steps.base.outputs.value }}
+
+      - name: Install Rust (wasm target, for the manager PWA)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache Cargo registry + manager build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            source/manager/target
+          key: ${{ runner.os }}-cargo-manager-${{ hashFiles('source/manager/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-manager-
+
+      - name: Install Trunk (manager PWA bundler)
+        uses: taiki-e/install-action@v2
+        with:
+          tool: trunk@0.22.2
+
+      - name: Test manager (model + validation + embedded content.json seed)
+        working-directory: source/manager
+        run: cargo test --locked
+
+      - name: Build manager PWA into dist/manager/
+        working-directory: source/manager
+        run: |
+          trunk build --release --locked
+          mkdir -p ../dist/manager
+          cp -r dist/. ../dist/manager/
+          test -f ../dist/manager/index.html
+          test -f ../dist/manager/manifest.webmanifest
+          test -f ../dist/manager/sw.js
+          ls ../dist/manager
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
