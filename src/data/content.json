@@ -51,14 +51,22 @@
       "cover": "/images/projects/new-project.png",
       "coverAlt": "test",
       "liveUrl": "https://khalilSarme.github.io/AL-KHALIL",
-      "tags": [],
+      "tags": [
+        "testtag"
+      ],
       "featured": true,
-      "services": [],
-      "stack": [],
-      "deliverables": [],
-      "challenge": "",
-      "approach": "",
-      "outcome": "",
+      "services": [
+        "testservice"
+      ],
+      "stack": [
+        "teststack"
+      ],
+      "deliverables": [
+        "testdeliver"
+      ],
+      "challenge": "testchallenge",
+      "approach": "testapproach",
+      "outcome": "testoutcome",
       "metrics": []
     }
   ],
