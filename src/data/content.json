@@ -36,7 +36,17 @@
     ],
     "socials": {}
   },
-  "services": [],
+  "services": [
+    {
+      "icon": "accessibility",
+      "track": "both",
+      "title": "New service",
+      "description": "testDescription",
+      "points": [
+        "testbullet"
+      ]
+    }
+  ],
   "processSteps": [],
   "teamMembers": [],
   "projects": [
