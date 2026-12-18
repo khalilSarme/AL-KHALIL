@@ -626,7 +626,7 @@ mod tests {
         assert_eq!(content.site.name, "AL");
         assert_eq!(content.site.suffix, "KHALIL");
         assert_eq!(content.site.clients.len(), 8);
-        assert!(content.projects.is_empty());
+        assert_eq!(content.projects.len(), 1);
         let json = to_pretty_json(&content);
         assert!(json.ends_with('\n'));
         let reparsed = parse_content(&json).expect("round-trip parses");
@@ -646,6 +646,7 @@ mod tests {
     #[test]
     fn full_project_round_trip_omits_empty_optionals() {
         let mut content = seed_content();
+        let seed_project_count = content.projects.len();
         content.projects.push(Project {
             slug: "lumen-bank".into(),
             title: "Lumen Bank".into(),
@@ -673,7 +674,11 @@ mod tests {
         assert!(!json.contains("\"repoUrl\""), "empty optional omitted: {json}");
         assert!(json.contains("\"featured\": true"));
         let reparsed = parse_content(&json).unwrap();
-        assert_eq!(reparsed.projects[0].tags, vec!["Fintech".to_string()]);
+        assert_eq!(reparsed.projects.len(), seed_project_count + 1);
+        assert_eq!(
+            reparsed.projects.last().unwrap().tags,
+            vec!["Fintech".to_string()]
+        );
         assert_eq!(error_count(&validate(&reparsed)), 0);
     }
 
