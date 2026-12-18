@@ -39,6 +39,27 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [],
+  "projects": [
+    {
+      "slug": "new-project",
+      "title": "New project",
+      "client": "test1",
+      "year": "2026",
+      "category": "product",
+      "platform": "vue",
+      "summary": "test",
+      "cover": "/images/projects/new-project.png",
+      "coverAlt": "",
+      "tags": [],
+      "featured": true,
+      "services": [],
+      "stack": [],
+      "deliverables": [],
+      "challenge": "",
+      "approach": "",
+      "outcome": "",
+      "metrics": []
+    }
+  ],
   "testimonials": []
 }
