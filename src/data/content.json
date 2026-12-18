@@ -39,27 +39,6 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [
-    {
-      "slug": "new-project",
-      "title": "New project",
-      "client": "alomaraa",
-      "year": "2026",
-      "category": "product",
-      "platform": "vue",
-      "summary": "AlomaraaTel",
-      "cover": "/images/projects/new-project.jpg",
-      "coverAlt": "alomaraa",
-      "tags": [],
-      "featured": true,
-      "services": [],
-      "stack": [],
-      "deliverables": [],
-      "challenge": "",
-      "approach": "",
-      "outcome": "",
-      "metrics": []
-    }
-  ],
+  "projects": [],
   "testimonials": []
 }
