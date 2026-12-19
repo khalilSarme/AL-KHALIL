@@ -39,6 +39,29 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [],
+  "projects": [
+    {
+      "slug": "esmaeelkhalil",
+      "title": "Esmaeel Khalil Project",
+      "client": "Khalil Sarme",
+      "year": "2026",
+      "category": "PRODUCT",
+      "platform": "react",
+      "summary": "summerytest",
+      "cover": "/images/projects/20261209_173450.jpg",
+      "coverAlt": "imgtest",
+      "liveUrl": "",
+      "repoUrl": "",
+      "tags": [],
+      "featured": true,
+      "services": [],
+      "stack": [],
+      "deliverables": [],
+      "challenge": "",
+      "approach": "",
+      "outcome": "",
+      "metrics": []
+    }
+  ],
   "testimonials": []
 }
