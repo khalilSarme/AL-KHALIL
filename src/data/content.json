@@ -39,29 +39,6 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [
-    {
-      "slug": "newapp",
-      "title": "New App",
-      "client": "ollama",
-      "year": "2026",
-      "category": "frontend",
-      "platform": "react",
-      "summary": "Summery",
-      "cover": "/images/projects/apple-touch-icon.png",
-      "coverAlt": "",
-      "liveUrl": "",
-      "repoUrl": "",
-      "tags": [],
-      "featured": true,
-      "services": [],
-      "stack": [],
-      "deliverables": [],
-      "challenge": "",
-      "approach": "",
-      "outcome": "",
-      "metrics": []
-    }
-  ],
+  "projects": [],
   "testimonials": []
 }
