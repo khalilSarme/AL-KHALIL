@@ -34,16 +34,32 @@
       "Performance",
       "Web Apps"
     ],
-    "socials": {
-      "linkedin": "",
-      "github": "",
-      "dribbble": "",
-      "x": ""
-    }
+    "socials": {}
   },
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [],
+  "projects": [
+    {
+      "slug": "khalilapp",
+      "title": "KhalilApp",
+      "client": "SyrianTech",
+      "year": "2026",
+      "category": "product",
+      "platform": "react-native",
+      "summary": "test",
+      "cover": "/images/projects/01a26387-f7c1-7645-b944-fba4852e0b49.png",
+      "coverAlt": "Test Leader",
+      "tags": [],
+      "services": [],
+      "stack": [],
+      "deliverables": [],
+      "challenge": "",
+      "approach": "",
+      "outcome": "",
+      "metrics": [],
+      "featured": true
+    }
+  ],
   "testimonials": []
 }
