@@ -78,6 +78,35 @@
       "approach": "testapproach",
       "outcome": "testoutcome",
       "metrics": []
+    },
+    {
+      "slug": "testapp-test",
+      "title": "TestApp-test",
+      "client": "Mutaz.net",
+      "year": "2026",
+      "category": "product",
+      "platform": "react-native",
+      "summary": "this is summery",
+      "cover": "/images/projects/testapp-test.jpg",
+      "coverAlt": "TestApp-cvrtext",
+      "liveUrl": "https://khalilSarme.github.io/AL-KHALIL",
+      "tags": [
+        "Tag"
+      ],
+      "featured": true,
+      "services": [
+        "Service"
+      ],
+      "stack": [
+        "Stack1"
+      ],
+      "deliverables": [
+        "Deliver1"
+      ],
+      "challenge": "chan1",
+      "approach": "approach",
+      "outcome": "outcome",
+      "metrics": []
     }
   ],
   "testimonials": []
