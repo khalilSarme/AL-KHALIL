@@ -39,27 +39,6 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [
-    {
-      "slug": "khalilapp",
-      "title": "KhalilApp",
-      "client": "SyrianTech",
-      "year": "2026",
-      "category": "frontend",
-      "platform": "vue",
-      "summary": "see",
-      "cover": "/images/projects/photo-2026-12-04-15-06-37-mxu2yqhr.jpg",
-      "coverAlt": "",
-      "tags": [],
-      "services": [],
-      "stack": [],
-      "deliverables": [],
-      "challenge": "",
-      "approach": "",
-      "outcome": "",
-      "metrics": [],
-      "featured": true
-    }
-  ],
+  "projects": [],
   "testimonials": []
 }
