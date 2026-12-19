@@ -39,6 +39,29 @@
   "services": [],
   "processSteps": [],
   "teamMembers": [],
-  "projects": [],
+  "projects": [
+    {
+      "slug": "khalilapp",
+      "title": "Khalil App",
+      "client": "Esmaeel",
+      "year": "2026",
+      "category": "frontend",
+      "platform": "react",
+      "summary": "summery",
+      "cover": "/images/projects/20261209_173450.jpg",
+      "coverAlt": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "tags": [],
+      "featured": true,
+      "services": [],
+      "stack": [],
+      "deliverables": [],
+      "challenge": "",
+      "approach": "",
+      "outcome": "",
+      "metrics": []
+    }
+  ],
   "testimonials": []
 }
