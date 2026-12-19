@@ -13,7 +13,7 @@ const socialItems = [
 </script>
 
 <template>
-  <footer class="border-t border-line bg-paper-deep/60">
+  <footer class="border-t border-line bg-paper-deep/60 backdrop-blur-sm">
     <div class="mx-auto max-w-7xl px-5 py-14 sm:px-8">
       <div class="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
         <div class="max-w-sm">

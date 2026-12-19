@@ -57,7 +57,7 @@ const trackBadge: Record<Service['track'], string> = {
                 class="rounded-full px-2.5 py-1 text-[11px] font-bold tracking-wide uppercase"
                 :class="
                   service.track === 'design'
-                    ? 'bg-accent-soft text-accent-deep dark:text-accent'
+                    ? 'bg-accent-soft text-accent dark:text-accent'
                     : service.track === 'frontend'
                       ? 'bg-sky-100 text-sky-700 dark:bg-sky-950 dark:text-sky-300'
                       : 'bg-lime-pop/60 text-ink'

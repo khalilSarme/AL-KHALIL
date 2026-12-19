@@ -60,14 +60,14 @@ const marqueeItems = [...site.marquee, ...site.marquee]
             <div class="mt-8 flex flex-wrap items-center gap-3">
               <RouterLink
                 to="/work"
-                class="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-paper transition hover:bg-accent hover:text-white dark:bg-paper dark:text-ink dark:hover:bg-accent dark:hover:text-white"
+                class="inline-flex items-center gap-2 rounded-full aurora-gradient px-6 py-3.5 text-sm font-semibold text-white transition hover:brightness-110"
               >
                 See our work
                 <ArrowRight class="size-4" aria-hidden="true" />
               </RouterLink>
               <RouterLink
                 to="/team"
-                class="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-6 py-3.5 text-sm font-semibold transition hover:border-ink"
+                class="inline-flex items-center gap-2 rounded-full border border-line bg-paper-deep/60 px-6 py-3.5 text-sm font-semibold text-ink backdrop-blur-sm transition hover:bg-paper-deep hover:border-accent/30"
               >
                 Meet the team
               </RouterLink>
@@ -77,7 +77,7 @@ const marqueeItems = [...site.marquee, ...site.marquee]
           <Reveal :delay="320">
             <div class="mt-6 flex flex-wrap gap-2" aria-label="Team disciplines">
               <span
-                class="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent-deep dark:text-accent"
+                class="inline-flex items-center gap-1.5 rounded-full bg-accent-soft border border-accent/20 px-3 py-1.5 text-xs font-semibold text-accent"
               >
                 <PenTool class="size-3.5" aria-hidden="true" /> UI/UX Design
               </span>
@@ -100,7 +100,7 @@ const marqueeItems = [...site.marquee, ...site.marquee]
             <div
               v-for="(project, index) in heroProjects"
               :key="project.slug"
-              class="overflow-hidden rounded-2xl border border-line bg-paper shadow-pop"
+              class="overflow-hidden rounded-2xl border border-line bg-paper-deep/60 shadow-pop backdrop-blur-md"
               :class="index === 0 ? 'rotate-[-2deg]' : 'relative z-10 -mt-16 ml-16 rotate-[1.5deg]'"
             >
               <img
@@ -114,7 +114,7 @@ const marqueeItems = [...site.marquee, ...site.marquee]
               </div>
             </div>
             <div
-              class="absolute -bottom-5 left-6 z-20 flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-xs font-semibold text-paper shadow-pop dark:bg-paper dark:text-ink"
+              class="absolute -bottom-5 left-6 z-20 flex items-center gap-2 rounded-full bg-ink/85 border border-line px-4 py-2 text-xs font-semibold text-ink shadow-pop backdrop-blur-md"
             >
               <ArrowDown class="size-3.5 animate-bounce" />
               Scroll to explore
@@ -136,7 +136,7 @@ const marqueeItems = [...site.marquee, ...site.marquee]
     </div>
 
     <div
-      class="border-t border-line bg-ink py-3.5 text-paper dark:bg-paper-deep dark:text-ink"
+      class="border-t border-line bg-paper-deep/60 py-3.5 text-ink backdrop-blur-sm"
       aria-hidden="true"
     >
       <div class="flex w-max animate-marquee gap-0">

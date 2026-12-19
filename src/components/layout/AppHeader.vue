@@ -30,7 +30,7 @@ function isActive(to: string): boolean {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-line/70 bg-paper/85 backdrop-blur-md">
+  <header class="site-header-glass sticky top-0 z-50 border-b backdrop-blur-xl">
     <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
       <RouterLink
         to="/"
@@ -78,7 +78,7 @@ function isActive(to: string): boolean {
 
         <RouterLink
           to="/contact"
-          class="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-accent-deep sm:inline-flex"
+          class="hidden rounded-full aurora-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110 sm:inline-flex"
         >
           Start a project
         </RouterLink>
@@ -113,7 +113,7 @@ function isActive(to: string): boolean {
         </RouterLink>
         <RouterLink
           to="/contact"
-          class="mt-2 block rounded-full bg-accent px-5 py-3 text-center text-sm font-semibold text-white"
+          class="mt-2 block rounded-full aurora-gradient px-5 py-3 text-center text-sm font-semibold text-white"
           @click="menuOpen = false"
         >
           Start a project

@@ -173,7 +173,7 @@ const budgets = ['Under €10k', '€10k – €25k', '€25k – €50k', '€5
                     class="rounded-full border px-3.5 py-2 text-sm font-medium transition"
                     :class="
                       form.budget === budget
-                        ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
+                        ? 'border-ink aurora-gradient text-white dark:border-paper dark:bg-paper dark:text-ink'
                         : 'border-line bg-paper hover:border-ink'
                     "
                     @click="form.budget = form.budget === budget ? '' : budget"
@@ -212,7 +212,7 @@ const budgets = ['Under €10k', '€10k – €25k', '€25k – €50k', '€5
 
               <button
                 type="submit"
-                class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-accent-deep sm:w-auto"
+                class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full aurora-gradient px-6 py-3.5 text-sm font-semibold text-white transition hover:brightness-110 sm:w-auto"
               >
                 Send enquiry
                 <Send class="size-4" aria-hidden="true" />

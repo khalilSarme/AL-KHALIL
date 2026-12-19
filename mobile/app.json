@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "AL KHALIL Manager",
+    "slug": "alkhalil-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#070B19"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alkhalil.manager",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow AL KHALIL Manager to select project and team images for your portfolio."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#070B19"
+      },
+      "package": "com.alkhalil.manager",
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-image-picker",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "portfolio": {
+        "defaultOwner": "khalilSarme",
+        "defaultRepo": "AL-KHALIL",
+        "defaultBranch": "main",
+        "defaultContentPath": "src/data/content.json"
+      },
+      "eas": {
+        "projectId": "f0db5e59-faba-423a-8096-a0fe2928667a"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}

@@ -8,7 +8,7 @@ defineProps<{ project: Project }>()
 <template>
   <RouterLink
     :to="`/work/${project.slug}`"
-    class="group block overflow-hidden rounded-2xl border border-line bg-paper shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-pop"
+    class="group block overflow-hidden rounded-2xl border border-line bg-paper-deep/60 shadow-card backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:shadow-pop hover:border-accent/30"
     :aria-label="`${project.title} — ${project.summary}`"
   >
     <div class="relative aspect-[3/2] overflow-hidden bg-paper-deep">
@@ -24,7 +24,7 @@ defineProps<{ project: Project }>()
         {{ categoryLabels[project.category] }}
       </span>
       <span
-        class="absolute right-4 bottom-4 grid size-10 translate-y-2 place-items-center rounded-full bg-accent text-white opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100"
+        class="absolute right-4 bottom-4 grid size-10 translate-y-2 place-items-center rounded-full aurora-gradient text-white opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100"
         aria-hidden="true"
       >
         <ArrowUpRight class="size-5" />
@@ -44,7 +44,7 @@ defineProps<{ project: Project }>()
         <li
           v-for="tag in project.tags"
           :key="tag"
-          class="rounded-full bg-paper-deep px-2.5 py-1 text-xs font-medium text-ink-soft"
+          class="rounded-full bg-paper-deep/60 border border-line px-2.5 py-1 text-xs font-medium text-ink-soft"
         >
           {{ tag }}
         </li>
